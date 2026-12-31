@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>tower-relay</Name>
+  <Repository>ghcr.io/bkopanja/tower-relay:latest</Repository>
+  <Registry>https://github.com/bkopanja/tower-relay/pkgs/container/tower-relay</Registry>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://k-tech.rs/tower/support/</Support>
+  <Project>https://github.com/bkopanja/tower-relay</Project>
+  <Overview>Watches your Unraid server and sends push notifications to the Tower app: Unraid alerts, stopped containers and outages. Needs Unraid 7.2 or newer, an API key with the Viewer role and the Tower app on your phone. Keep the port on your LAN or VPN.</Overview>
+  <Category>Tools:Utilities</Category>
+  <Icon>https://raw.githubusercontent.com/bkopanja/unraid-templates/main/icons/tower-relay.png</Icon>
+  <ExtraParams>--restart unless-stopped</ExtraParams>
+  <Config Name="Port" Target="8787" Default="8787" Mode="tcp" Description="Port Tower connects to" Type="Port" Display="always" Required="true" Mask="false">8787</Config>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/tower-relay" Mode="rw" Description="Where the paired devices are kept" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/tower-relay</Config>
+  <Config Name="Unraid address" Target="UNRAID_URL" Default="" Mode="" Description="Same address you use in Tower, e.g. http://192.168.1.20" Type="Variable" Display="always" Required="true" Mask="false"></Config>
+  <Config Name="Unraid API key" Target="UNRAID_API_KEY" Default="" Mode="" Description="A key with the Viewer role is enough" Type="Variable" Display="always" Required="true" Mask="true"></Config>
+  <Config Name="Pairing secret" Target="RELAY_SECRET" Default="" Mode="" Description="A long random string. Tower asks for it when you connect" Type="Variable" Display="always" Required="true" Mask="true"></Config>
+  <Config Name="Certificate fingerprint" Target="UNRAID_CERT_FINGERPRINT" Default="" Mode="" Description="Only for a self-signed certificate. The container log prints the value if it is needed" Type="Variable" Display="advanced" Required="false" Mask="false"></Config>
+</Container>

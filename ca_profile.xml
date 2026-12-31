@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>Hi, I'm Bojan Kopanja. I make Tower, a phone app for checking and controlling your Unraid server, and Tower Relay, the container that sends its push notifications.</Profile>
+  <Icon>https://raw.githubusercontent.com/bkopanja/unraid-templates/main/icons/tower-relay.png</Icon>
+  <WebPage>https://k-tech.rs/tower/</WebPage>
+</CommunityApplications>
