@@ -16,5 +16,5 @@
   <Config Name="Unraid address" Target="UNRAID_URL" Default="" Mode="" Description="The address of the Unraid web UI, starting with http:// or https://. Add the port if it is not the default, e.g. http://192.168.1.20:3080" Type="Variable" Display="always" Required="true" Mask="false"></Config>
   <Config Name="Unraid API key" Target="UNRAID_API_KEY" Default="" Mode="" Description="A key with the Viewer role is enough" Type="Variable" Display="always" Required="true" Mask="true"></Config>
   <Config Name="Pairing secret" Target="RELAY_SECRET" Default="" Mode="" Description="A long random string. Tower asks for it when you connect" Type="Variable" Display="always" Required="true" Mask="true"></Config>
-  <Config Name="Certificate fingerprint" Target="UNRAID_CERT_FINGERPRINT" Default="" Mode="" Description="Only for a self-signed certificate. The container log prints the value if it is needed" Type="Variable" Display="advanced" Required="false" Mask="false"></Config>
+  <Config Name="Certificate fingerprint" Target="UNRAID_CERT_FINGERPRINT" Default="" Mode="" Description="Needed when the address starts with https:// and your browser says Not Secure. The guide shows how to get it" Type="Variable" Display="advanced" Required="false" Mask="false"></Config>
 </Container>
